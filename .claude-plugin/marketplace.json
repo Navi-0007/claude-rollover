@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-rollover",
+  "description": "Continue a long Claude Code chat in a small copy of itself.",
+  "owner": {
+    "name": "Navi-0007"
+  },
+  "plugins": [
+    {
+      "name": "rollover",
+      "description": "Continue a long Claude Code chat in a small copy of itself: a written handoff, alarms handed over cleanly, and a trimmed chat that opens fast.",
+      "author": {
+        "name": "Navi-0007"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Navi-0007/claude-rollover",
+      "displayName": "Rollover"
+    }
+  ]
+}

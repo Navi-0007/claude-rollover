@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect width="920" height="330" rx="14" fill="#181A26"/>
+  <text x="32" y="44" fill="#E8E9F0" font-size="17" font-weight="600">The old chat: one file that keeps everything</text>
+  <g>
+    <rect x="32" y="62" width="560" height="54" rx="6" fill="#2A2F45"/>
+    <g fill="#3A4160"><rect x="40" y="70" width="60" height="38" rx="3"/><rect x="106" y="70" width="60" height="38" rx="3"/><rect x="172" y="70" width="60" height="38" rx="3"/><rect x="238" y="70" width="60" height="38" rx="3"/><rect x="304" y="70" width="60" height="38" rx="3"/><rect x="370" y="70" width="60" height="38" rx="3"/><rect x="436" y="70" width="60" height="38" rx="3"/></g>
+    <rect x="502" y="70" width="82" height="38" rx="3" fill="#D97757"/>
+    <text x="266" y="94" fill="#9CA3C4" font-size="13" text-anchor="middle">summarized long ago: never read again, still in the file</text>
+    <text x="543" y="94" fill="#181A26" font-size="12" font-weight="600" text-anchor="middle">last summary</text>
+    <text x="543" y="134" fill="#D97757" font-size="12" text-anchor="middle">all that Claude reads</text>
+    <text x="604" y="95" fill="#9CA3C4" font-size="14">476 MB</text>
+  </g>
+  <path d="M543 142 L543 176" stroke="#D97757" stroke-width="3"/><path d="M535 170 L543 184 L551 170 Z" fill="#D97757"/>
+  <text x="32" y="212" fill="#E8E9F0" font-size="17" font-weight="600">After /rollover</text>
+  <rect x="32" y="228" width="250" height="70" rx="8" fill="#22263A" stroke="#3A4160"/>
+  <text x="48" y="254" fill="#E8E9F0" font-size="14" font-weight="600">Old chat</text>
+  <text x="48" y="276" fill="#9CA3C4" font-size="12.5">unchanged, stops acting,</text><text x="48" y="292" fill="#9CA3C4" font-size="12.5">stays as the full record</text>
+  <rect x="302" y="228" width="250" height="70" rx="8" fill="#22263A" stroke="#3A4160"/>
+  <text x="318" y="254" fill="#E8E9F0" font-size="14" font-weight="600">Handoff file</text>
+  <text x="318" y="276" fill="#9CA3C4" font-size="12.5">state, decisions, open questions,</text><text x="318" y="292" fill="#9CA3C4" font-size="12.5">next steps, alarms</text>
+  <rect x="572" y="228" width="316" height="70" rx="8" fill="#2B2320" stroke="#D97757" stroke-width="2"/>
+  <text x="588" y="254" fill="#F3E3DA" font-size="14" font-weight="600">New chat · 1.4 MB</text>
+  <text x="588" y="276" fill="#D9B8A8" font-size="12.5">last summary + what followed, same name,</text><text x="588" y="292" fill="#D9B8A8" font-size="12.5">model and Remote Control; alarms set again</text>
+</svg>

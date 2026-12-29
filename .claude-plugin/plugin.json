@@ -1,0 +1,18 @@
+{
+  "name": "rollover",
+  "version": "0.1.0",
+  "description": "Continue a long Claude Code chat in a small copy of itself: a written handoff, alarms handed over cleanly, and a trimmed chat that opens fast.",
+  "license": "MIT",
+  "author": {
+    "name": "Navi-0007"
+  },
+  "homepage": "https://github.com/Navi-0007/claude-rollover",
+  "repository": "https://github.com/Navi-0007/claude-rollover",
+  "keywords": [
+    "handoff",
+    "compact",
+    "context",
+    "sessions"
+  ],
+  "displayName": "Rollover"
+}

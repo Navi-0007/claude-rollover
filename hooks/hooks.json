@@ -1,0 +1,15 @@
+{
+  "description": "When a chat that has grown large is opened or summarized, remind Claude that /rollover exists.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/suggest.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
